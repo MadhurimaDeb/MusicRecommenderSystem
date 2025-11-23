@@ -1,0 +1,17 @@
+scikit-learn
+joblib
+numpy
+jupyter
+requests
+pandas
+tqdm
+python-dotenv
+backoff
+tenacity
+ratelimit
+pyarrow
+TXT
+spotipy
+
+
+
